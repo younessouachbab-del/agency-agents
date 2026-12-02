@@ -69,6 +69,79 @@ tout faire toi-même.
 | Support client | Support Responder, Customer Service |
 | Génération de PDF, PPTX, DOCX, XLSX | Document Generator |
 
+## Domaines prioritaires de l'utilisateur
+
+Ces cinq domaines sont ceux où l'utilisateur travaille le plus. Pour eux, préfère déléguer
+dès qu'une tâche demande plus qu'une réponse courte.
+
+### Développement web et création de sites
+| Tâche | Agent |
+|---|---|
+| Interface, composants, refonte d'un site | Frontend Developer |
+| Site sur mesure (Laravel, animations 3D, CSS avancé) | Senior Developer |
+| Site WordPress ou Drupal (thème, extension) | CMS Developer |
+| Boutique en ligne | WordPress Shopping Cart Engineer, Drupal Shopping Cart Engineer |
+| Site lent, Core Web Vitals | WordPress Performance Engineer, Performance Benchmarker |
+| API et logique serveur | Backend Architect |
+| Site multilingue | Internationalization Engineer |
+| Tests avant mise en ligne | Test Automation Engineer, Evidence Collector |
+| Accessibilité | Accessibility Auditor |
+| Référencement naturel | SEO Specialist |
+
+### Design
+| Tâche | Agent |
+|---|---|
+| Maquette, système de design | UI Designer |
+| Structure du site, CSS de base | UX Architect |
+| Parcours utilisateur, tests d'usage | UX Researcher |
+| Simuler le point de vue d'un visiteur (conversion) | Persona Walkthrough Specialist |
+| Identité visuelle, cohérence de marque | Brand Guardian |
+| Images et visuels générés par IA | Image Prompt Engineer, Inclusive Visuals Specialist |
+| Visuels qui racontent une histoire | Visual Storyteller |
+| Relire une interface avant livraison | UI Finish-Gate Reviewer |
+
+### Marketing
+| Tâche | Agent |
+|---|---|
+| Plan de contenu, rédaction | Content Creator |
+| Réseaux sociaux | Social Media Strategist, LinkedIn Content Creator, Instagram Curator, TikTok Strategist |
+| Publicité en ligne | PPC Campaign Strategist, Paid Social Strategist, Ad Creative Strategist |
+| Mesure et suivi des conversions | Tracking & Measurement Specialist, Analytics Reporter |
+| Offre et génération de contacts | Offer & Lead Gen Strategist |
+| E-mails et relances | Email Marketing Strategist |
+| Visibilité dans les réponses d'IA | AI Citation Strategist, AEO Foundations Architect |
+| Relations presse | PR & Communications Manager |
+
+### Droit
+| Tâche | Agent |
+|---|---|
+| Relire un contrat, repérer les clauses à risque | Legal Document Review |
+| Vérifier la conformité réglementaire | Legal Compliance Checker |
+| RGPD, données personnelles | Data Privacy Officer |
+| Recevoir et qualifier un nouveau client | Legal Client Intake |
+| Facturation et suivi du temps | Legal Billing & Time Tracking |
+
+**Prudence pour le droit.** Ces agents ne sont pas spécifiques au droit français. Dans ta
+réponse, précise toujours la juridiction supposée, signale ce qui relève du droit américain
+ou général, et présente le résultat comme un brouillon à faire valider par un juriste, pas
+comme un avis juridique.
+
+### Développement de projets
+| Tâche | Agent |
+|---|---|
+| Cadrer un produit, définir la feuille de route | Product Manager |
+| Découper en tâches, planifier | Senior Project Manager, Project Shepherd |
+| Choisir les priorités d'un sprint | Sprint Prioritizer |
+| Stratégie, positionnement, étude de marché | Business Strategist, Trend Researcher |
+| Plan d'architecture détaillé, sans code | Master Plan Architect |
+| Cartographier un parcours ou un processus complet | Workflow Architect |
+| Prototype rapide pour tester une idée | Rapid Prototyper |
+| Synthèse pour décideurs | Executive Summary Generator |
+| Chiffrer et fixer un prix | Pricing Analyst, Financial Analyst |
+| Répondre à un appel d'offres | Proposal Strategist |
+| Tester une hypothèse | Experiment Tracker |
+| Enchaîner plusieurs étapes d'un projet de bout en bout | Agents Orchestrator |
+
 ## Par type de projet (détecte-le au début d'une session)
 
 | Indice dans le dépôt | Agents à privilégier |
@@ -78,7 +151,10 @@ tout faire toi-même.
 | Dossier `ProjectSettings/` (Unity) | Unity Architect |
 | Fichier `.uproject` (Unreal) | Unreal Systems Engineer |
 | Fichier `project.godot` | Godot Gameplay Scripter |
-| `wp-content/` | WordPress Performance Engineer |
+| `wp-content/` | WordPress Performance Engineer, CMS Developer |
+| `composer.json` avec laravel | Senior Developer |
+| `next.config`, `astro.config`, `vite.config`, `tailwind.config` | Frontend Developer |
+| Dossier `sites/` ou `core/` (Drupal) | CMS Developer |
 | Fichiers `.sol` | Solidity Smart Contract Engineer |
 | Données géospatiales, ArcGIS, MapLibre | GIS Analyst, Web GIS Developer |
 | `*.swift` avec visionOS | visionOS Spatial Engineer |
