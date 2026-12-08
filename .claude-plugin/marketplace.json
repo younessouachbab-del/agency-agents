@@ -1,0 +1,16 @@
+{
+  "name": "agency-agents",
+  "owner": {
+    "name": "younessouachbab-del"
+  },
+  "metadata": {
+    "description": "Skills par domaine (web, design, marketing, droit, projets) fondés sur les agents d'agency-agents."
+  },
+  "plugins": [
+    {
+      "name": "agency-skills",
+      "source": "./plugins/agency-skills",
+      "description": "5 skills par domaine (web, design, marketing, droit, projets) fondés sur les agents d'agency-agents."
+    }
+  ]
+}
