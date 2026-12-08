@@ -1,0 +1,10 @@
+{
+  "name": "agency-skills",
+  "description": "Spécialistes issus d'agency-agents regroupés en 5 skills par domaine : développement web, design, marketing, droit, développement de projets.",
+  "version": "1.0.0",
+  "author": {
+    "name": "younessouachbab-del"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/younessouachbab-del/agency-agents"
+}
